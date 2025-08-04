@@ -1,0 +1,13 @@
+package project.Lib;
+
+import JdbcConnect.*;
+public class App 
+{
+    public static void main( String[] args ) throws Exception
+    {
+        System.out.println( "Hello World!" );
+        
+        Connect a = new Connect();
+        a.jdbcon();
+    }
+}

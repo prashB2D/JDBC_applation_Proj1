@@ -1,0 +1,61 @@
+package Ioperation;
+
+import java.util.Scanner;
+
+public class Operation {
+	
+
+	Scanner sc=new Scanner(System.in);
+		
+	void addBook()
+	{
+		
+		System.out.println("enter the Book ID");
+		String Isbn=sc.nextLine();
+		System.out.println("Enter the author");
+		String author=sc.nextLine();
+		System.out.println("Enter the title");
+		String title=sc.nextLine();
+		
+		
+		
+		
+		
+		
+//		Book b=new Book(Isbn,author,title);
+//		if(!bk.containsKey(Isbn))
+//		{
+//			bk.put(Isbn, b)
+//		}
+//		else
+//		{
+//			System.out.println("Book already Exist");
+//		}
+	}
+		
+
+
+//	void removeBook()
+//	{
+//		if(!bk.containsKey(Isbn)))
+//	{
+//		bk.remove(Isbn,b)
+//	}
+//	else
+//	{
+//		System.out.println("no book found");
+//		
+//	}
+//
+//	}
+//	
+//	void display() {
+//		
+//	}
+//	
+//	void search() {
+//		
+//	}
+	}
+
+

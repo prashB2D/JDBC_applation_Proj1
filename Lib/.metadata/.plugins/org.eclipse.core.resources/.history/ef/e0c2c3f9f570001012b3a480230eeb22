@@ -1,0 +1,7 @@
+package JdbcConnect;
+
+public interface Ioperation {
+	
+	
+
+}

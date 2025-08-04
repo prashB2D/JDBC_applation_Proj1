@@ -1,0 +1,10 @@
+package Ioperation;
+
+public interface IOPerationMethod {
+	
+	void addBook();
+	void removeBook();
+	void display();
+	void search();
+
+}

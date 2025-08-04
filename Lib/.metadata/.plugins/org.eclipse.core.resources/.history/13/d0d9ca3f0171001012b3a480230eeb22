@@ -1,0 +1,87 @@
+package Ioperation;
+
+import java.sql.Connection;
+import java.sql.PreparedStatement;
+import java.sql.SQLException;
+import java.util.Scanner;
+
+import ut.Myconnection;
+
+public class Operation {
+	
+
+	Scanner sc=new Scanner(System.in);
+	
+		
+	public void addBook() throws ClassNotFoundException, SQLException
+	{
+		Connection con = Myconnection.getConnect();
+		
+    String sqlUpdate ="insert into book  values(?,?,?,?)";
+        
+      
+		System.out.println("enter the Book ID");
+		int Isbn=sc.nextInt();
+		System.out.println("Enter the author");
+		String author=sc.nextLine();
+		System.out.println("Enter the title");
+		String title=sc.nextLine();
+		System.out.println("Enter the year");
+		String year=sc.nextLine();
+		
+		
+		  PreparedStatement po = con.prepareStatement(sqlUpdate);
+		  po.setInt(1, Isbn);
+		  po.setString(2, title);
+		  po.setString(3, author);
+		  po.setString(2, year);
+
+		  int re = po.executeUpdate();
+		  if(re>0) {
+			  System.out.println("working");
+		  }
+		  else {
+			  System.out.println("nope");
+		  }
+		
+		
+		
+		
+		
+//		Book b=new Book(Isbn,author,title);
+//		if(!bk.containsKey(Isbn))
+//		{
+//			bk.put(Isbn, b)
+//		}
+//		else
+//		{
+//			System.out.println("Book already Exist");
+//		}
+	}
+		
+
+
+//	void removeBook()
+//	{
+//		if(!bk.containsKey(Isbn)))
+//	{
+//		bk.remove(Isbn,b)
+//	}
+//	else
+//	{
+//		System.out.println("no book found");
+//		
+//	}
+//
+//	}
+//	
+//	void display() {
+//		
+//	}
+//	
+//	void search() {
+//		
+//	}
+	}
+
+

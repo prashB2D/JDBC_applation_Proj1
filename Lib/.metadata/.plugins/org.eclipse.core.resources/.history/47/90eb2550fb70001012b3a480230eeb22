@@ -1,0 +1,11 @@
+package JdbcConnect;
+
+public interface Ioperation {
+
+	    void addBook(Book book);
+	    void removeBook(String bookId);
+	    Book findBook(String bookId);
+	
+
+
+}
